@@ -1,0 +1,121 @@
+Order_ID,Order_Date,City,Category,Product,Quantity,Unit_Price,Discount_Pct,Sales_Amount,Profit
+1001,2026-05-29,Mumbai,Apparel,Running Shoes,1,4800,5,4560.0,1077.65
+1002,2026-08-23,Bengaluru,Appliances,Microwave,2,11800,10,21240.0,6273.81
+1003,2026-01-19,Bengaluru,Furniture,Office Chair,1,9500,15,8075.0,2125.2
+1004,2026-04-04,Mumbai,Appliances,Coffee Maker,2,6200,15,10540.0,2187.77
+1005,2026-01-17,Hyderabad,Appliances,Coffee Maker,2,6200,0,12400.0,3030.12
+1006,2026-06-09,Pune,Apparel,Formal Shirt,3,1800,15,4590.0,1217.13
+1007,2026-02-28,Hyderabad,Electronics,Monitor,4,16500,0,66000.0,18446.51
+1008,2026-02-25,Chennai,Electronics,Headphones,1,4500,10,4050.0,1023.58
+1009,2026-01-03,Bengaluru,Furniture,Office Chair,4,9500,5,36100.0,6658.25
+1010,2026-07-15,Mumbai,Appliances,Microwave,3,11800,15,30090.0,5013.38
+1011,2026-08-05,Chennai,Apparel,Jacket,5,3200,0,16000.0,4681.43
+1012,2026-01-17,Delhi,Apparel,Formal Shirt,4,1800,0,7200.0,1786.55
+1013,2026-06-06,Chennai,Appliances,Microwave,2,11800,5,22420.0,6454.84
+1014,2026-02-21,Pune,Appliances,Air Purifier,1,14500,5,13775.0,3877.88
+1015,2026-03-28,Hyderabad,Electronics,Laptop,5,58000,10,261000.0,55875.51
+1016,2026-02-19,Bengaluru,Apparel,Jacket,3,3200,5,9120.0,1641.63
+1017,2026-02-22,Hyderabad,Electronics,Headphones,2,4500,0,9000.0,1664.06
+1018,2026-08-16,Mumbai,Electronics,Laptop,4,58000,15,197200.0,48304.22
+1019,2026-01-12,Bengaluru,Furniture,Standing Desk,4,22000,5,83600.0,19092.06
+1020,2026-05-18,Bengaluru,Apparel,Jacket,2,3200,10,5760.0,1124.85
+1021,2026-04-04,Hyderabad,Appliances,Microwave,1,11800,5,11210.0,2495.53
+1022,2026-02-25,Mumbai,Electronics,Smartphone,3,26000,0,78000.0,15536.77
+1023,2026-04-25,Pune,Furniture,Bookshelf,3,7500,5,21375.0,3428.62
+1024,2026-05-20,Chennai,Apparel,Running Shoes,3,4800,10,12960.0,2313.56
+1025,2026-04-22,Mumbai,Appliances,Coffee Maker,1,6200,5,5890.0,871.36
+1026,2026-03-29,Pune,Appliances,Coffee Maker,1,6200,10,5580.0,1274.69
+1027,2026-02-22,Delhi,Appliances,Microwave,1,11800,0,11800.0,2429.51
+1028,2026-04-26,Pune,Apparel,Formal Shirt,2,1800,15,3060.0,794.2
+1029,2026-08-08,Pune,Electronics,Laptop,3,58000,0,174000.0,43603.2
+1030,2026-06-09,Hyderabad,Apparel,Formal Shirt,1,1800,5,1710.0,367.87
+1031,2026-04-17,Delhi,Apparel,Jacket,2,3200,10,5760.0,1006.18
+1032,2026-07-23,Chennai,Electronics,Smartphone,2,26000,5,49400.0,8275.6
+1033,2026-08-23,Chennai,Furniture,Standing Desk,2,22000,0,44000.0,13098.88
+1034,2026-08-18,Chennai,Furniture,Office Chair,5,9500,0,47500.0,9180.65
+1035,2026-08-27,Chennai,Furniture,Bookshelf,4,7500,5,28500.0,4490.16
+1036,2026-01-11,Hyderabad,Electronics,Headphones,4,4500,5,17100.0,4309.27
+1037,2026-01-30,Bengaluru,Electronics,Laptop,3,58000,10,156600.0,27817.01
+1038,2026-07-05,Hyderabad,Appliances,Air Purifier,3,14500,0,43500.0,7761.42
+1039,2026-04-10,Mumbai,Appliances,Air Purifier,2,14500,15,24650.0,4047.25
+1040,2026-02-12,Hyderabad,Appliances,Coffee Maker,2,6200,10,11160.0,2915.44
+1041,2026-07-13,Mumbai,Apparel,Jacket,2,3200,10,5760.0,1290.87
+1042,2026-01-09,Hyderabad,Furniture,Standing Desk,5,22000,10,99000.0,26135.04
+1043,2026-08-19,Hyderabad,Apparel,Jacket,4,3200,10,11520.0,1781.41
+1044,2026-06-19,Delhi,Apparel,Running Shoes,1,4800,15,4080.0,599.58
+1045,2026-01-15,Mumbai,Electronics,Monitor,2,16500,15,28050.0,8352.84
+1046,2026-08-02,Delhi,Furniture,Standing Desk,4,22000,10,79200.0,15763.34
+1047,2026-07-30,Pune,Furniture,Bookshelf,5,7500,10,33750.0,9334.82
+1048,2026-02-05,Mumbai,Appliances,Coffee Maker,2,6200,15,10540.0,2956.44
+1049,2026-05-15,Delhi,Electronics,Laptop,1,58000,15,49300.0,9158.16
+1050,2026-06-10,Bengaluru,Apparel,Jacket,3,3200,15,8160.0,1459.13
+1051,2026-02-04,Hyderabad,Electronics,Monitor,1,16500,15,14025.0,2182.37
+1052,2026-05-19,Delhi,Appliances,Coffee Maker,3,6200,15,15810.0,2629.66
+1053,2026-01-20,Chennai,Furniture,Bookshelf,5,7500,15,31875.0,8235.83
+1054,2026-07-15,Mumbai,Electronics,Headphones,5,4500,0,22500.0,3195.73
+1055,2026-03-07,Pune,Furniture,Bookshelf,2,7500,10,13500.0,3032.89
+1056,2026-05-29,Pune,Furniture,Bookshelf,5,7500,0,37500.0,6407.75
+1057,2026-01-14,Chennai,Furniture,Standing Desk,1,22000,5,20900.0,4538.61
+1058,2026-03-20,Mumbai,Furniture,Office Chair,2,9500,15,16150.0,3358.24
+1059,2026-07-22,Delhi,Furniture,Standing Desk,1,22000,10,19800.0,3339.59
+1060,2026-01-02,Delhi,Apparel,Jacket,2,3200,10,5760.0,1018.7
+1061,2026-08-16,Pune,Furniture,Bookshelf,4,7500,5,28500.0,6899.87
+1062,2026-02-20,Bengaluru,Furniture,Bookshelf,3,7500,10,20250.0,5879.94
+1063,2026-08-07,Pune,Appliances,Coffee Maker,2,6200,10,11160.0,2088.12
+1064,2026-03-15,Chennai,Appliances,Air Purifier,2,14500,0,29000.0,5812.33
+1065,2026-05-16,Hyderabad,Furniture,Standing Desk,2,22000,15,37400.0,8188.91
+1066,2026-05-28,Mumbai,Furniture,Office Chair,1,9500,15,8075.0,2294.1
+1067,2026-07-25,Hyderabad,Electronics,Headphones,2,4500,5,8550.0,1882.9
+1068,2026-07-11,Hyderabad,Electronics,Headphones,5,4500,0,22500.0,5623.21
+1069,2026-02-22,Chennai,Apparel,Jacket,2,3200,0,6400.0,1291.23
+1070,2026-07-03,Chennai,Furniture,Bookshelf,5,7500,15,31875.0,8029.32
+1071,2026-03-01,Bengaluru,Furniture,Office Chair,4,9500,15,32300.0,8441.5
+1072,2026-06-12,Pune,Furniture,Standing Desk,4,22000,10,79200.0,11964.38
+1073,2026-06-21,Hyderabad,Apparel,Formal Shirt,1,1800,10,1620.0,353.21
+1074,2026-07-25,Delhi,Apparel,Running Shoes,5,4800,10,21600.0,6368.02
+1075,2026-01-15,Delhi,Appliances,Coffee Maker,3,6200,5,17670.0,3250.1
+1076,2026-02-25,Mumbai,Furniture,Office Chair,5,9500,10,42750.0,7817.28
+1077,2026-08-10,Chennai,Electronics,Smartphone,3,26000,0,78000.0,22575.98
+1078,2026-06-06,Hyderabad,Apparel,Formal Shirt,3,1800,10,4860.0,1123.09
+1079,2026-07-11,Mumbai,Appliances,Microwave,5,11800,5,56050.0,11742.7
+1080,2026-01-16,Delhi,Apparel,Running Shoes,2,4800,5,9120.0,2387.67
+1081,2026-07-20,Mumbai,Electronics,Headphones,1,4500,10,4050.0,916.05
+1082,2026-02-08,Bengaluru,Electronics,Smartphone,2,26000,0,52000.0,11678.03
+1083,2026-03-15,Pune,Appliances,Air Purifier,4,14500,10,52200.0,13644.29
+1084,2026-04-13,Hyderabad,Appliances,Microwave,3,11800,15,30090.0,4548.28
+1085,2026-01-28,Bengaluru,Apparel,Formal Shirt,4,1800,0,7200.0,1490.39
+1086,2026-02-09,Delhi,Furniture,Standing Desk,2,22000,0,44000.0,6759.88
+1087,2026-07-22,Mumbai,Apparel,Jacket,4,3200,15,10880.0,1655.08
+1088,2026-02-11,Bengaluru,Apparel,Formal Shirt,2,1800,0,3600.0,936.99
+1089,2026-06-25,Pune,Apparel,Jacket,2,3200,10,5760.0,1696.53
+1090,2026-07-07,Pune,Electronics,Monitor,1,16500,5,15675.0,3252.02
+1091,2026-05-16,Pune,Electronics,Smartphone,2,26000,5,49400.0,10738.54
+1092,2026-07-06,Hyderabad,Furniture,Standing Desk,2,22000,15,37400.0,10285.59
+1093,2026-05-15,Chennai,Apparel,Formal Shirt,1,1800,0,1800.0,399.97
+1094,2026-04-15,Mumbai,Appliances,Microwave,2,11800,10,21240.0,4761.57
+1095,2026-05-21,Hyderabad,Electronics,Smartphone,1,26000,15,22100.0,3741.2
+1096,2026-02-21,Pune,Furniture,Office Chair,5,9500,0,47500.0,7634.71
+1097,2026-02-22,Bengaluru,Furniture,Standing Desk,1,22000,0,22000.0,3249.17
+1098,2026-02-24,Chennai,Furniture,Standing Desk,5,22000,15,93500.0,14782.54
+1099,2026-07-31,Pune,Apparel,Jacket,2,3200,10,5760.0,1077.28
+1100,2026-01-14,Chennai,Appliances,Air Purifier,3,14500,0,43500.0,11651.08
+1101,2026-08-05,Delhi,Electronics,Laptop,1,58000,5,55100.0,16270.47
+1102,2026-07-03,Pune,Appliances,Coffee Maker,1,6200,0,6200.0,1755.71
+1103,2026-02-02,Pune,Electronics,Monitor,4,16500,10,59400.0,15595.52
+1104,2026-01-29,Hyderabad,Apparel,Jacket,3,3200,15,8160.0,1896.89
+1105,2026-07-05,Mumbai,Apparel,Formal Shirt,2,1800,5,3420.0,821.47
+1106,2026-04-19,Pune,Apparel,Formal Shirt,1,1800,5,1710.0,292.97
+1107,2026-07-20,Delhi,Furniture,Standing Desk,4,22000,10,79200.0,18130.23
+1108,2026-05-20,Bengaluru,Electronics,Monitor,3,16500,10,44550.0,8209.3
+1109,2026-04-18,Mumbai,Appliances,Coffee Maker,2,6200,10,11160.0,3225.19
+1110,2026-05-15,Mumbai,Apparel,Jacket,1,3200,15,2720.0,709.5
+1111,2026-05-15,Pune,Appliances,Air Purifier,3,14500,10,39150.0,6966.53
+1112,2026-05-15,Delhi,Electronics,Headphones,2,4500,15,7650.0,1706.63
+1113,2026-01-28,Bengaluru,Furniture,Standing Desk,1,22000,10,19800.0,3212.45
+1114,2026-07-23,Chennai,Appliances,Microwave,3,11800,0,35400.0,8069.19
+1115,2026-07-27,Bengaluru,Furniture,Bookshelf,5,7500,0,37500.0,6339.67
+1116,2026-05-08,Delhi,Furniture,Office Chair,3,9500,10,25650.0,6752.37
+1117,2026-07-21,Pune,Appliances,Air Purifier,2,14500,15,24650.0,6540.34
+1118,2026-08-27,Pune,Appliances,Air Purifier,2,14500,10,26100.0,5931.32
+1119,2026-04-15,Pune,Apparel,Formal Shirt,2,1800,15,3060.0,898.01
+1120,2026-06-22,Delhi,Furniture,Standing Desk,4,22000,15,74800.0,20152.08

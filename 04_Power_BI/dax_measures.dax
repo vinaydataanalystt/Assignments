@@ -1,0 +1,33 @@
+-- ============================================================================
+-- Power BI DAX Calculated Columns & Measures
+-- Matches class lecture: 06th Sept - DAX in Power BI
+-- Table Name in Power BI: sales_dataset
+-- ============================================================================
+
+-- 1. Calculated Column (Table Tools -> New Column)
+Gross_Revenue = sales_dataset[Quantity] * sales_dataset[Unit_Price]
+
+-- 2. Core KPI Measures (Home -> New Measure)
+Total Sales = SUM(sales_dataset[Sales_Amount])
+
+Total Profit = SUM(sales_dataset[Profit])
+
+Total Quantity = SUM(sales_dataset[Quantity])
+
+Average Sales = AVERAGE(sales_dataset[Sales_Amount])
+
+Number of Orders = DISTINCTCOUNT(sales_dataset[Order_ID])
+
+Profit Margin % = DIVIDE([Total Profit], [Total Sales], 0)
+
+-- 3. CALCULATE Measures (from class lecture)
+Delhi Sales = CALCULATE([Total Sales], sales_dataset[City] = "Delhi")
+
+Electronics Sales = CALCULATE([Total Sales], sales_dataset[Category] = "Electronics")
+
+Delhi Electronics Sales =
+CALCULATE(
+    [Total Sales],
+    sales_dataset[City] = "Delhi",
+    sales_dataset[Category] = "Electronics"
+)
